@@ -1,0 +1,1 @@
+2.Class Vehice memang mempunyai system.println nya ya itu "Vehicle is Moving" yang di turunkan juga ke subclassnya yaitu car tapi di car itu dilakukan override yang dimana menimpa method move dengan system.out.println baru yaitu "Car is Moving" dan vehicle itu di simpan di variabel v1 dan car di variabel v2 kemudian di bawah di panggil
